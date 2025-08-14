@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="eventCapturinBubbling.js" defer></script>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: arial,sans-serif;
+        }
+        .box{
+            min-width: 100px;
+            min-height: 100px;
+            padding: 5rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        main{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .grandParent{
+            background-color: rgb(5, 171, 171);
+            color: #fff;
+        }
+        .parent{
+            background-color: rgb(2, 129, 129);
+            color: #fff;
+        }
+        .child{
+            background-color: rgb(1, 80, 80);
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="grandParent box">
+            Grand Parent
+            <div class="parent box">
+                Parent
+                <div class="child box">
+                    Child
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
